@@ -1,13 +1,13 @@
 ## Welcome to my GitHub :^)
 
-```diff
-+ ooo        ooooo             ooooooooooooo                     oooo       
-+ `88.       .888'             8'   888   `8                     `888       
-+  888b     d'888  oooo d8b         888       .ooooo.   .ooooo.   888 .oo.  
-+  8 Y88. .P  888  `888""8P         888      d88' `88b d88' `"Y8  888P"Y88b 
-+  8  `888'   888   888             888      888ooo888 888        888   888 
-+  8    Y     888   888             888      888    .o 888   .o8  888   888 
-+ o8o        o888o d888b           o888o     `Y8bod8P' `Y8bod8P' o888o o888o
+```text
+ ooo        ooooo             ooooooooooooo                     oooo       
+ `88.       .888'             8'   888   `8                     `888       
+  888b     d'888  oooo d8b         888       .ooooo.   .ooooo.   888 .oo.  
+  8 Y88. .P  888  `888""8P         888      d88' `88b d88' `"Y8  888P"Y88b 
+  8  `888'   888   888             888      888ooo888 888        888   888 
+  8    Y     888   888             888      888    .o 888   .o8  888   888 
+ o8o        o888o d888b           o888o     `Y8bod8P' `Y8bod8P' o888o o888o
 ```
 <!--
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=3FB950&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%40+Frans+Schartau" alt="Typing intro" />
